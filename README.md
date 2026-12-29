@@ -143,7 +143,7 @@ jupyter notebook notebooks/
 
 | Parameter | Value | Source |
 |-----------|-------|--------|
-| GPU active threshold | 300 W (total of 6 GPUs) | ORNL V100 idle ~180 W |
+| GPU active threshold | 250 W (total of 6 GPUs) | Above V100 idle (~180 W), below sustained load |
 | Shiftable workload fraction | 30% (central estimate) | Literature review (Appendix) |
 | Sensitivity range | 20% – 40% | Literature review |
 | Coal emission factor | 1,000 gCO₂/kWh | IPCC AR5 lifecycle |
@@ -166,11 +166,4 @@ After running the pipeline, `data/processed/` will contain:
 
 ## Team
 
-| Name | Student ID |
-|------|-----------|
-| Aditya Anil More | 125122479 |
-| Chetan Dummegere Kumar | 125111933 |
-| Jobi Joy Mathew | 125111294 |
-| Kartik Anil Shah | 124119829 |
-| Sarvesh Deepak Pisal | 125119869 |
-| Srushti Rajendrakumar Shetti | 125121632 |
+Aditya Anil More · Chetan Dummegere Kumar · Jobi Joy Mathew · Kartik Anil Shah · Sarvesh Deepak Pisal · **Srushti Shetti**
