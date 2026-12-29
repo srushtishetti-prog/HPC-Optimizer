@@ -1,7 +1,19 @@
-# HPC Carbon Optimizer
+# ⚡ HPC Carbon Optimizer: Carbon-Aware Scheduling for Data Centres
 
-**IS6611 Applied Research in Business Analytics — Group 11**  
-Carbon Emission Reduction in Data Centres through Smart Scheduling
+🏆 **Awarded Best Project – Sustainable Hi-Tech Economy**, MSc Business Analytics, University College Cork (2025–2026)
+🔗 **Live app:** [Streamlit dashboard](https://chetan200247-hpc-optimizer-appmain-scg5ea.streamlit.app/)
+
+> Forecasts grid carbon intensity 48 hours ahead and recommends the cleanest time to run flexible HPC jobs, achieving **up to 23.8% carbon reduction per job**, with no new hardware and no impact on time-critical work.
+
+**Tech:** Python · pandas · XGBoost · scikit-learn · statsmodels · PuLP · Streamlit · Plotly · EIA REST API
+
+### My contribution
+- Built the **CSRD Compliance dashboard** view (KPI cards, savings scenario slider, audit-trail export)
+- Ran the **forecasting model comparison**: 6 models evaluated on MAE, RMSE and MAPE
+- Mapped **as-is / to-be processes** in swimlane diagrams
+- Led the literature review, documentation and final submission
+
+*Group project (6 members): IS6611 Applied Research in Business Analytics, Group 11.*
 
 ---
 
